@@ -98,18 +98,21 @@ Si editás un archivo y guardás, la página se actualiza sola.
 
 ## PASO 5 — Subir el proyecto a GitHub
 
-1. Abrí **GitHub Desktop**.
-2. Menú **File → Add local repository**.
-3. En "Local path" poné: `C:\PROYECTOS IA\BERRYPOP\sitio-web` → **Add repository**.
-4. Si te ofrece *"create a repository"*, aceptá.
-5. Abajo a la izquierda vas a ver un cuadrito de texto que dice *Summary*.
-   Escribí ahí: `primera version` y apretá el botón azul **Commit to main**.
-6. Arriba va a aparecer el botón **Publish repository**. Apretalo.
-7. **Destildá** la opción *"Keep this code private"* si querés que sea público
-   (da igual para que funcione; dejalo privado si preferís).
-8. **Publish repository**.
+Este paso ya está hecho: Claude conectó `sitio-web` al repositorio
+`github.com/moracelsi-coder/berrypop` y subió la primera versión completa.
+Tu proyecto ya tiene respaldo en la nube.
 
-Listo, tu proyecto está en la nube.
+**De acá en adelante, para guardar cambios nuevos no hace falta que hagas
+nada manual:** pedile a Claude en el chat que suba los cambios y lo hace
+con comandos directos (te va a avisar si en algún momento necesita que
+inicies sesión en GitHub desde una ventana del navegador — eso pasa una
+sola vez cada tanto, no en cada subida).
+
+Si en algún momento preferís hacerlo vos misma con botones en vez de
+pedírselo a Claude, la alternativa es instalar **GitHub Desktop**
+(https://desktop.github.com), abrir `File → Add local repository`,
+apuntar a `C:\PROYECTOS IA\BERRYPOP\sitio-web`, y desde ahí usar
+**Commit** y **Push** cada vez que quieras guardar una versión nueva.
 
 ---
 
@@ -181,9 +184,8 @@ excerpt: "La bajada. Dos o tres líneas que enganchen."
 5. Para meter una imagen en el medio del texto:
    - copiá la imagen a la carpeta `public/articulos/`
    - escribí en el texto: `![descripción de la imagen](/articulos/nombre.png)`
-6. Si esa nota tenía una tapa en "Próximamente", abrí `lib/portadas.js` y borrá
-   ese bloque de la lista (así no queda duplicada).
-7. Guardá, abrí GitHub Desktop, escribí un resumen, **Commit** y **Push**.
+6. Guardá el archivo y pedile a Claude que suba los cambios a GitHub
+   (o hacelo vos con GitHub Desktop: **Commit** y **Push**).
 
 En un minuto está publicada.
 
@@ -214,8 +216,6 @@ C:\PROYECTOS IA\BERRYPOP\sitio-web\
 │   ├── portadas\         ← tapas de los artículos
 │   ├── articulos\        ← imágenes que van dentro del texto
 │   └── logo.png          ← el logo
-│
-├── lib\portadas.js       ← lista de tapas "próximamente" (TOCÁ ESTE)
 │
 ├── pages\                ← el código de cada página del sitio
 ├── components\           ← piezas visuales reutilizables
